@@ -1,0 +1,77 @@
+Collecting PyQt6==6.6.1
+  Obtaining dependency information for PyQt6==6.6.1 from https://files.pythonhosted.org/packages/6d/40/e91a88d5c716e2982eb2eef5d4c314add196951e7d430e90eb0fe8fb81a1/PyQt6-6.6.1-cp38-abi3-win_amd64.whl.metadata
+  Using cached PyQt6-6.6.1-cp38-abi3-win_amd64.whl.metadata (2.2 kB)
+Collecting PyQt6-Qt6==6.6.1
+  Obtaining dependency information for PyQt6-Qt6==6.6.1 from https://files.pythonhosted.org/packages/c9/f3/1b5b83ba66254091735d021bcecf9fe03fd86bb09e55efc633b734071a54/PyQt6_Qt6-6.6.1-py3-none-win_amd64.whl.metadata
+  Using cached PyQt6_Qt6-6.6.1-py3-none-win_amd64.whl.metadata (551 bytes)
+Collecting PyQt6-sip==13.6.0
+  Obtaining dependency information for PyQt6-sip==13.6.0 from https://files.pythonhosted.org/packages/6e/c9/37ff56008c9d23f94ab76630f449ba1a3a76a49cedac4ffcba891f4692fd/PyQt6_sip-13.6.0-cp312-cp312-win_amd64.whl.metadata
+  Using cached PyQt6_sip-13.6.0-cp312-cp312-win_amd64.whl.metadata (524 bytes)
+Collecting opencv-python==4.9.0.80
+  Obtaining dependency information for opencv-python==4.9.0.80 from https://files.pythonhosted.org/packages/c7/ec/9dabb6a9abfdebb3c45b0cc52dec901caafef2b2c7e7d6a839ed86d81e91/opencv_python-4.9.0.80-cp37-abi3-win_amd64.whl.metadata
+  Using cached opencv_python-4.9.0.80-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Requirement already satisfied: numpy in c:\users\matt\appdata\local\programs\python\python312\lib\site-packages (2.2.6)
+Collecting pytest==7.4.3
+  Obtaining dependency information for pytest==7.4.3 from https://files.pythonhosted.org/packages/f3/8c/f16efd81ca8e293b2cc78f111190a79ee539d0d5d36ccd49975cb3beac60/pytest-7.4.3-py3-none-any.whl.metadata
+  Using cached pytest-7.4.3-py3-none-any.whl.metadata (7.9 kB)
+Collecting pyinstaller==6.3.0
+  Obtaining dependency information for pyinstaller==6.3.0 from https://files.pythonhosted.org/packages/fc/2b/72fe6fa39f0353331f0e8c54e0915768ad48e0bff0433d10353ba81ffea5/pyinstaller-6.3.0-py3-none-win_amd64.whl.metadata
+  Using cached pyinstaller-6.3.0-py3-none-win_amd64.whl.metadata (8.3 kB)
+Collecting iniconfig (from pytest==7.4.3)
+  Obtaining dependency information for iniconfig from https://files.pythonhosted.org/packages/2c/e1/e6716421ea10d38022b952c159d5161ca1193197fb744506875fbb87ea7b/iniconfig-2.1.0-py3-none-any.whl.metadata
+  Using cached iniconfig-2.1.0-py3-none-any.whl.metadata (2.7 kB)
+Requirement already satisfied: packaging in c:\users\matt\appdata\local\programs\python\python312\lib\site-packages (from pytest==7.4.3) (25.0)
+Collecting pluggy<2.0,>=0.12 (from pytest==7.4.3)
+  Obtaining dependency information for pluggy<2.0,>=0.12 from https://files.pythonhosted.org/packages/54/20/4d324d65cc6d9205fabedc306948156824eb9f0ee1633355a8f7ec5c66bf/pluggy-1.6.0-py3-none-any.whl.metadata
+  Using cached pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Requirement already satisfied: colorama in c:\users\matt\appdata\local\programs\python\python312\lib\site-packages (from pytest==7.4.3) (0.4.6)
+Requirement already satisfied: setuptools>=42.0.0 in c:\users\matt\appdata\local\programs\python\python312\lib\site-packages (from pyinstaller==6.3.0) (80.9.0)
+Collecting altgraph (from pyinstaller==6.3.0)
+  Obtaining dependency information for altgraph from https://files.pythonhosted.org/packages/4d/3f/3bc3f1d83f6e4a7fcb834d3720544ca597590425be5ba9db032b2bf322a2/altgraph-0.17.4-py2.py3-none-any.whl.metadata
+  Using cached altgraph-0.17.4-py2.py3-none-any.whl.metadata (7.3 kB)
+Collecting pyinstaller-hooks-contrib>=2021.4 (from pyinstaller==6.3.0)
+  Obtaining dependency information for pyinstaller-hooks-contrib>=2021.4 from https://files.pythonhosted.org/packages/a2/26/23b4cfc77d7f808c69f59070e1e8293a579ec281a547c61562357160b346/pyinstaller_hooks_contrib-2025.9-py3-none-any.whl.metadata
+  Using cached pyinstaller_hooks_contrib-2025.9-py3-none-any.whl.metadata (16 kB)
+Collecting pefile>=2022.5.30 (from pyinstaller==6.3.0)
+  Obtaining dependency information for pefile>=2022.5.30 from https://files.pythonhosted.org/packages/54/16/12b82f791c7f50ddec566873d5bdd245baa1491bac11d15ffb98aecc8f8b/pefile-2024.8.26-py3-none-any.whl.metadata
+  Using cached pefile-2024.8.26-py3-none-any.whl.metadata (1.4 kB)
+Collecting pywin32-ctypes>=0.2.1 (from pyinstaller==6.3.0)
+  Obtaining dependency information for pywin32-ctypes>=0.2.1 from https://files.pythonhosted.org/packages/de/3d/8161f7711c017e01ac9f008dfddd9410dff3674334c233bde66e7ba65bbf/pywin32_ctypes-0.2.3-py3-none-any.whl.metadata
+  Using cached pywin32_ctypes-0.2.3-py3-none-any.whl.metadata (3.9 kB)
+Using cached PyQt6-6.6.1-cp38-abi3-win_amd64.whl (6.5 MB)
+Downloading PyQt6_Qt6-6.6.1-py3-none-win_amd64.whl (62.2 MB)
+   ---------------------------------------- 62.2/62.2 MB 4.3 MB/s eta 0:00:00
+Downloading PyQt6_sip-13.6.0-cp312-cp312-win_amd64.whl (73 kB)
+   ---------------------------------------- 73.1/73.1 kB 4.2 MB/s eta 0:00:00
+Downloading opencv_python-4.9.0.80-cp37-abi3-win_amd64.whl (38.6 MB)
+   ---------------------------------------- 38.6/38.6 MB 5.0 MB/s eta 0:00:00
+Downloading pytest-7.4.3-py3-none-any.whl (325 kB)
+   ---------------------------------------- 325.1/325.1 kB 3.3 MB/s eta 0:00:00
+Downloading pyinstaller-6.3.0-py3-none-win_amd64.whl (1.3 MB)
+   ---------------------------------------- 1.3/1.3 MB 3.4 MB/s eta 0:00:00
+Downloading pefile-2024.8.26-py3-none-any.whl (74 kB)
+   ---------------------------------------- 74.8/74.8 kB ? eta 0:00:00
+Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+Downloading pyinstaller_hooks_contrib-2025.9-py3-none-any.whl (444 kB)
+   ---------------------------------------- 444.3/444.3 kB 1.7 MB/s eta 0:00:00
+Downloading pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Downloading altgraph-0.17.4-py2.py3-none-any.whl (21 kB)
+Downloading iniconfig-2.1.0-py3-none-any.whl (6.0 kB)
+Installing collected packages: PyQt6-Qt6, altgraph, pywin32-ctypes, PyQt6-sip, pyinstaller-hooks-contrib, pluggy, pefile, opencv-python, iniconfig, pytest, PyQt6, pyinstaller
+  Attempting uninstall: PyQt6-Qt6
+    Found existing installation: PyQt6-Qt6 6.9.2
+    Uninstalling PyQt6-Qt6-6.9.2:
+      Successfully uninstalled PyQt6-Qt6-6.9.2
+  Attempting uninstall: PyQt6-sip
+    Found existing installation: PyQt6_sip 13.10.2
+    Uninstalling PyQt6_sip-13.10.2:
+      Successfully uninstalled PyQt6_sip-13.10.2
+  Attempting uninstall: opencv-python
+    Found existing installation: opencv-python 4.12.0.88
+    Uninstalling opencv-python-4.12.0.88:
+      Successfully uninstalled opencv-python-4.12.0.88
+  Attempting uninstall: PyQt6
+    Found existing installation: PyQt6 6.9.1
+    Uninstalling PyQt6-6.9.1:
+      Successfully uninstalled PyQt6-6.9.1
+Successfully installed PyQt6-6.6.1 PyQt6-Qt6-6.6.1 PyQt6-sip-13.6.0 altgraph-0.17.4 iniconfig-2.1.0 opencv-python-4.9.0.80 pefile-2024.8.26 pluggy-1.6.0 pyinstaller-6.3.0 pyinstaller-hooks-contrib-2025.9 pytest-7.4.3 pywin32-ctypes-0.2.3

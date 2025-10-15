@@ -1,0 +1,16 @@
+{
+  "video_directory": "Z:/Finalized",
+  "video_extensions": ".mp4,.avi,.mkv,.mov,.wmv,.webm",
+  "frames_per_video": 10,
+  "confidence_threshold": 0.3,
+  "skip_existing": true,
+  "short_video_threshold": 30,
+  "long_video_threshold": 600,
+  "min_watch_short": 0.7,
+  "min_watch_medium": 0.6,
+  "min_watch_long": 0.4,
+  "seek_bonus": 0.5,
+  "exploration_ratio": 0.15,
+  "diversity_threshold": 0.6,
+  "initial_feed_count": 15
+}
